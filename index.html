@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="대전 동구 평생학습 강좌를 내 관심사와 조건에 맞춰 찾아보세요.">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>동구 배움처방전 | 나에게 맞는 배움을 찾다</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="동구 배움처방전 홈">
+      <span class="brand-mark">배움</span>
+      <span><b>동구 배움처방전</b><small>대전 동구 평생학습 강좌 찾기</small></span>
+    </a>
+    <span class="top-note">내게 맞는 배움을 한눈에</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DONG-GU LEARNING GUIDE</p>
+        <h1>무엇을 배우고 싶으신가요?</h1>
+        <p class="hero-desc">관심 있는 분야나 배우고 싶은 내용을 편하게 적어보세요.<br>나에게 맞는 동구 평생학습 강좌를 찾아드릴게요.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="book book-one"></div><div class="book book-two"></div>
+        <div class="plant"><i></i><i></i><i></i><b></b></div>
+      </div>
+    </section>
+
+    <section class="search-panel" aria-label="강좌 검색">
+      <label for="query" class="search-label">어떤 배움을 찾고 계신가요?</label>
+      <div class="search-row">
+        <input id="query" type="search" placeholder="예: 어르신이 배우기 좋은 스마트폰 수업, 그림 그리기, 무료 강좌" autocomplete="off">
+        <button id="searchBtn" class="primary-btn">강좌 찾기 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="suggestions">
+        <span>이렇게 찾아보세요</span>
+        <button class="suggestion" data-query="스마트폰 컴퓨터 디지털">디지털 배우기</button>
+        <button class="suggestion" data-query="그림 만들기 공예 미술">만들기·미술</button>
+        <button class="suggestion" data-query="성인 취미">성인 취미</button>
+        <button class="suggestion" data-query="어린이 학생">어린이·청소년</button>
+        <button class="suggestion" data-query="무료">무료 강좌</button>
+      </div>
+      <p class="helper">정확한 강좌명을 몰라도 괜찮아요. 관심사나 배우고 싶은 내용을 입력해 보세요.</p>
+    </section>
+
+    <section class="filter-panel">
+      <div class="filter-heading">
+        <div><p class="eyebrow">FIND YOUR CLASS</p><h2>조건을 선택해 볼까요?</h2></div>
+        <button id="resetBtn" class="reset-btn">초기화 ↺</button>
+      </div>
+      <div class="filters">
+        <label>누가 배울까요?
+          <select id="targetFilter">
+            <option value="">전체 대상</option>
+            <option value="성인">성인</option>
+            <option value="초등학생">초등학생</option>
+            <option value="청소년">청소년</option>
+            <option value="어르신">어르신</option>
+            <option value="영유아">영유아·유아</option>
+          </select>
+        </label>
+        <label>어디에서 배울까요?
+          <select id="placeFilter"><option value="">전체 장소</option></select>
+        </label>
+        <label>수강료는요?
+          <select id="feeFilter">
+            <option value="">전체</option><option value="무료">무료</option><option value="유료">유료</option>
+          </select>
+        </label>
+        <label>강좌 상태
+          <select id="statusFilter">
+            <option value="">전체</option><option value="교육중">교육중</option><option value="모집중">모집중</option><option value="교육종료">교육종료</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="results-section" aria-live="polite">
+      <div class="results-heading">
+        <div><p class="eyebrow">RECOMMENDED CLASSES</p><h2 id="resultTitle">나에게 맞는 강좌</h2></div>
+        <span id="resultCount" class="result-count">강좌를 불러오는 중...</span>
+      </div>
+      <div id="activeSummary" class="active-summary"></div>
+      <div id="results" class="results-grid"></div>
+      <div id="empty" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div><h3>조건에 맞는 강좌를 찾지 못했어요.</h3>
+        <p>검색어를 조금 바꾸거나 선택한 조건을 줄여서 다시 찾아보세요.</p>
+        <button id="emptyReset" class="outline-btn">조건 초기화</button>
+      </div>
+    </section>
+
+    <section class="notice">
+      <span class="notice-icon">i</span>
+      <p><b>이용 안내</b><br>강좌 정보는 제공된 자료를 바탕으로 정리했습니다. 신청 가능 여부와 잔여 인원은 실시간으로 반영되지 않을 수 있으니, 신청 전 해당 교육기관의 최신 공지를 확인해 주세요. 대상이 비어 있는 강좌는 신청 가능 대상을 임의로 판단하지 않았습니다.</p>
+    </section>
+  </main>
+  <footer><b>동구 배움처방전</b><span>배움으로 연결되는 우리 동네</span><small>강좌 정보 출처: 제공된 대전 동구 평생학습 강좌 자료</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
